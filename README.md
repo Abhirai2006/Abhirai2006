@@ -106,7 +106,7 @@
     <tr><th>Contribution metric</th><th>Current value</th></tr>
   </thead>
   <tbody>
-    <tr><td>Total contributions · last 12 months</td><td align="right">4220</td></tr>
+    <tr><td>Total contributions · last 12 months</td><td align="right">4231</td></tr>
     <tr><td>Active days · last 12 months</td><td align="right">166</td></tr>
     <tr><td>Current streak</td><td align="right">4 days</td></tr>
     <tr><td>Longest streak</td><td align="right">26 days</td></tr>
